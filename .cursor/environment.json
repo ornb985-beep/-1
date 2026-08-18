@@ -1,0 +1,11 @@
+{
+  "name": "Guestbook",
+  "install": "npm ci",
+  "terminals": [
+    {
+      "name": "web",
+      "command": "npm run dev"
+    }
+  ],
+  "ports": [3000]
+}
